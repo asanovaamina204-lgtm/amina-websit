@@ -1,0 +1,9 @@
+I am Amina, and you are working on my computer.
+
+This folder contains Amina's personal website. Keep the site modern, elegant, and direct, with a visual language that blends 3D depth and polished 2D layout.
+
+When making changes:
+- Keep the first version simple and easy to improve.
+- Use clear, contemporary wording suitable for a public personal website.
+- Prefer lightweight static files unless a framework becomes necessary.
+- Protect Amina's existing work and avoid overwriting files without checking first.
